@@ -1,3 +1,0 @@
-# RuneScape
-## Hiscores
-### Player
